@@ -1,0 +1,135 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      #20252d 0%,
+      #0b0d11 42%,
+      #000000 85%
+    );
+  color: #f4f7ff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(220, 240, 255, 0.35);
+}
+
+p {
+  color: #d5dbe5;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: #8deaff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(100, 225, 255, 0.8);
+}
+
+/* Login page */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 32px;
+  background: rgba(15, 18, 23, 0.88);
+  border: 1px solid rgba(210, 225, 245, 0.2);
+  border-radius: 16px;
+  box-shadow:
+    0 0 25px rgba(180, 210, 255, 0.08),
+    0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+.login-card h1 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px 16px;
+  color: #ffffff;
+  background: #090b0f;
+  border: 1px solid #454c57;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login-card input::placeholder {
+  color: #929ba9;
+}
+
+.login-card input:focus {
+  border-color: #75e5ff;
+  box-shadow: 0 0 12px rgba(117, 229, 255, 0.2);
+}
+
+.login-card button {
+  padding: 14px;
+  color: #05090d;
+  background: #a0edff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.login-card button:hover {
+  background: #ffffff;
+  box-shadow: 0 0 18px rgba(117, 229, 255, 0.4);
+}
+
+.login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-card p {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+}

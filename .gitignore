@@ -1,0 +1,20 @@
+
+# Environment secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Editor and system files
+.vscode/
+.DS_Store
