@@ -7,19 +7,19 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import Assistant from './pages/Assistant'
+import Settings from './pages/Settings'
+import ScanRecords from './pages/ScanRecords'
 
 import ProtectedRoute from './components/ProtectedRoute'
 import AppLayout from './components/AppLayout'
-import Settings from './pages/Settings'
+
 function App() {
   return (
     <Routes>
-      {/* Public pages */}
       <Route path="/" element={<LandingPage />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
 
-      {/* Protected application */}
       <Route
         element={
           <ProtectedRoute>
@@ -31,6 +31,14 @@ function App() {
         <Route path="/home" element={<Home />} />
         <Route path="/assistant" element={<Assistant />} />
         <Route path="/settings" element={<Settings />} />
+        <Route
+          path="/scan-history"
+          element={<ScanRecords mode="history" />}
+        />
+        <Route
+          path="/reports"
+          element={<ScanRecords mode="reports" />}
+        />
       </Route>
     </Routes>
   )

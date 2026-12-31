@@ -1,0 +1,279 @@
+
+.records-page {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 18px 5px 45px;
+  color: #f4f4f5;
+}
+
+.records-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.records-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #929292;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.records-live-dot {
+  width: 7px;
+  height: 7px;
+  background: #67e8f9;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #22d3ee;
+}
+
+.records-heading h1 {
+  margin: 14px 0 8px;
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 700;
+}
+
+.records-heading p {
+  color: #929292;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.records-refresh,
+.record-download {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  color: #67e8f9;
+  background: rgba(34, 211, 238, 0.06);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 180ms ease;
+  font-size: 12px;
+}
+
+.records-refresh:hover,
+.record-download:hover {
+  background: rgba(34, 211, 238, 0.14);
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.1);
+}
+
+.records-refresh:disabled,
+.record-download:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.records-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.records-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: linear-gradient(145deg, #111, #090909);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 11px;
+}
+
+.records-summary svg {
+  color: #67e8f9;
+}
+
+.records-summary span {
+  color: #999;
+  font-size: 11px;
+}
+
+.records-summary strong {
+  font-size: 27px;
+}
+
+.records-list-section {
+  padding: 23px;
+  background: #090909;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 12px;
+}
+
+.records-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.records-list-heading h2 {
+  font-size: 16px;
+}
+
+.records-list-heading span {
+  color: #888;
+  font-size: 11px;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.record-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  background: #101010;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+}
+
+.record-icon {
+  color: #67e8f9;
+  flex-shrink: 0;
+}
+
+.record-info {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.record-info strong {
+  font-size: 13px;
+}
+
+.record-info span,
+.record-info small {
+  color: #999;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.record-result {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.record-result strong {
+  font-size: 17px;
+}
+
+.record-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+
+.record-status.completed {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.record-status.failed {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.record-status.pending,
+.record-status.running {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.record-download {
+  flex-shrink: 0;
+}
+
+.records-empty,
+.records-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 180px;
+  color: #999;
+  text-align: center;
+  font-size: 12px;
+}
+
+.records-empty svg {
+  color: #67e8f9;
+}
+
+.records-error {
+  color: #fca5a5;
+}
+
+.records-error button {
+  padding: 8px 14px;
+  color: #67e8f9;
+  background: transparent;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.records-spinner {
+  animation: records-spin 1s linear infinite;
+}
+
+@keyframes records-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 700px) {
+  .records-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .records-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .record-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .record-info {
+    min-width: calc(100% - 45px);
+  }
+
+  .record-result {
+    margin-left: 35px;
+    align-items: flex-start;
+  }
+
+  .record-download {
+    margin-left: auto;
+  }
+
+  .records-list-section {
+    padding: 14px;
+  }
+}
